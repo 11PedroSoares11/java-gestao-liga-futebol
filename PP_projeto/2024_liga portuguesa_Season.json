@@ -1,0 +1,146 @@
+{
+  "currentRound": 6,
+  "year": 2024,
+  "name": "liga portuguesa",
+  "maxRounds": 6,
+  "matches": [
+    {
+      "awayClub": "Sporting Clube de Braga",
+      "round": 0,
+      "homeClub": "Sport Lisboa e Benfica",
+      "played": true,
+      "homeGoals": 3,
+      "awayGoals": 2
+    },
+    {
+      "awayClub": "Futebol Clube do Porto",
+      "round": 0,
+      "homeClub": "Sporting Clube de Portugal",
+      "played": true,
+      "homeGoals": 1,
+      "awayGoals": 2
+    },
+    {
+      "awayClub": "Futebol Clube do Porto",
+      "round": 1,
+      "homeClub": "Sport Lisboa e Benfica",
+      "played": true,
+      "homeGoals": 2,
+      "awayGoals": 2
+    },
+    {
+      "awayClub": "Sporting Clube de Portugal",
+      "round": 1,
+      "homeClub": "Sporting Clube de Braga",
+      "played": true,
+      "homeGoals": 3,
+      "awayGoals": 1
+    },
+    {
+      "awayClub": "Sporting Clube de Portugal",
+      "round": 2,
+      "homeClub": "Sport Lisboa e Benfica",
+      "played": true,
+      "homeGoals": 0,
+      "awayGoals": 2
+    },
+    {
+      "awayClub": "Sporting Clube de Braga",
+      "round": 2,
+      "homeClub": "Futebol Clube do Porto",
+      "played": true,
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
+      "awayClub": "Sport Lisboa e Benfica",
+      "round": 3,
+      "homeClub": "Sporting Clube de Braga",
+      "played": true,
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
+    {
+      "awayClub": "Sporting Clube de Portugal",
+      "round": 3,
+      "homeClub": "Futebol Clube do Porto",
+      "played": true,
+      "homeGoals": 2,
+      "awayGoals": 0
+    },
+    {
+      "awayClub": "Sport Lisboa e Benfica",
+      "round": 4,
+      "homeClub": "Futebol Clube do Porto",
+      "played": true,
+      "homeGoals": 1,
+      "awayGoals": 0
+    },
+    {
+      "awayClub": "Sporting Clube de Braga",
+      "round": 4,
+      "homeClub": "Sporting Clube de Portugal",
+      "played": true,
+      "homeGoals": 1,
+      "awayGoals": 0
+    },
+    {
+      "awayClub": "Sport Lisboa e Benfica",
+      "round": 5,
+      "homeClub": "Sporting Clube de Portugal",
+      "played": true,
+      "homeGoals": 1,
+      "awayGoals": 2
+    },
+    {
+      "awayClub": "Futebol Clube do Porto",
+      "round": 5,
+      "homeClub": "Sporting Clube de Braga",
+      "played": true,
+      "homeGoals": 1,
+      "awayGoals": 1
+    }
+  ],
+  "standings": [
+    {
+      "wins": 2,
+      "goalsConceded": 10,
+      "club": "Sport Lisboa e Benfica",
+      "draws": 1,
+      "losses": 3,
+      "goalsScored": 8,
+      "goalDifference": -2,
+      "points": 7
+    },
+    {
+      "wins": 2,
+      "goalsConceded": 9,
+      "club": "Sporting Clube de Portugal",
+      "draws": 0,
+      "losses": 4,
+      "goalsScored": 6,
+      "goalDifference": -3,
+      "points": 6
+    },
+    {
+      "wins": 3,
+      "goalsConceded": 5,
+      "club": "Futebol Clube do Porto",
+      "draws": 3,
+      "losses": 0,
+      "goalsScored": 9,
+      "goalDifference": 4,
+      "points": 12
+    },
+    {
+      "wins": 2,
+      "goalsConceded": 8,
+      "club": "Sporting Clube de Braga",
+      "draws": 2,
+      "losses": 2,
+      "goalsScored": 9,
+      "goalDifference": 1,
+      "points": 8
+    }
+  ]
+}

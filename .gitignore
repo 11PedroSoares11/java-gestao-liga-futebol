@@ -1,0 +1,5 @@
+.DS_Store
+apidocs/
+PP_projeto/build/
+PP_projeto/dist/
+PP_projeto/nbproject/private/
